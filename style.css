@@ -239,7 +239,7 @@ body[data-page="home"] {
 
 body[data-page="home"] .top {
   position: absolute;
-  top: 30px;
+  top: 15px;
   left: var(--page-pad);
   right: var(--page-pad);
   width: auto;
@@ -252,7 +252,8 @@ body[data-page="home"] .top[hidden] {
 body[data-page="home"] .projects {
   margin-top: 0;
   row-gap: var(--project-gap);
-  padding-block: clamp(110px, calc(var(--portrait-width) * 0.3), 160px);
+  padding-top: 15px;
+  padding-bottom: clamp(110px, calc(var(--portrait-width) * 0.3), 160px);
 }
 
 /* Without navigation, let Information lead directly into the first project. */
@@ -261,7 +262,7 @@ body[data-page="home"]:has(.top[hidden]) .home-information {
 }
 
 body[data-page="home"]:has(.top[hidden]) .projects {
-  padding-top: 80px;
+  padding-top: 15px;
 }
 
 body[data-page="home"] .project-block {
@@ -446,7 +447,7 @@ body[data-page="home"] .nav .nav__intro {
 }
 
 body[data-page="home"] .nav__link--information {
-  grid-column: 7 / -1;
+  grid-column: 3 / -1;
   grid-row: 1;
   margin: 0;
 }
@@ -470,10 +471,9 @@ html[data-home-navigation="new"] body[data-page="home"] .nav .nav__intro {
 }
 
 html[data-home-navigation="new"] body[data-page="home"] .nav__link--information {
-  grid-column: 1 / -1;
+  grid-column: 3 / -1;
   grid-row: 1;
   margin: 0;
-  margin-left: var(--nav-image-left);
 }
 
 html[data-home-navigation="new"] body[data-page="home"] .nav__link--enquire {
@@ -488,7 +488,7 @@ html[data-home-navigation="new"] body[data-page="home"] .nav__link--enquire {
   }
 
   html[data-home-navigation="new"] body[data-page="home"] .nav__link--information {
-    grid-column: 6 / 9;
+    grid-column: 3 / 9;
     margin-left: 0;
   }
 
